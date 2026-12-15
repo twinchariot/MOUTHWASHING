@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>My Study</title>
+  <title>the title of your study</title>
 </head>
 <body>
-  <p>Here are some ideas.</p>
-  <p>Each sentence begins on a new line.<br>
-  Each sentence ends after a complete thought.</p>
+  <p>some ideas</p>
+  <p>each sentence begins with<br>
+  and ends with</p>
 </body>
 </html>
