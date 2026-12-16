@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>the title of your study</title>
+  <title>yay</title>
 </head>
 <body>
-  <p>some ideas</p>
-  <p>each sentence begins with<br>
-  and ends with</p>
+  <p>epic</p>
+  <p>coding is so awesome<br>
+  cries</p>
 </body>
 </html>
